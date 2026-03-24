@@ -1,0 +1,192 @@
+{
+  "people": [
+    "Frodo",
+    "Samwise",
+    "Gandalf",
+    "Aragorn",
+    "Legolas",
+    "Gimli",
+    "Merry",
+    "Pippin",
+    "Boromir"
+  ],
+  "history": [
+    {
+      "date": "2026-03-23",
+      "pairs": [
+        [
+          "Legolas",
+          "Aragorn"
+        ],
+        [
+          "Pippin",
+          "Merry"
+        ],
+        [
+          "Gimli",
+          "Samwise"
+        ],
+        [
+          "Frodo",
+          "Boromir"
+        ]
+      ],
+      "leftover": "Gandalf"
+    },
+    {
+      "date": "2026-03-23",
+      "pairs": [
+        [
+          "Merry",
+          "Frodo"
+        ],
+        [
+          "Pippin",
+          "Aragorn"
+        ],
+        [
+          "Boromir",
+          "Gimli"
+        ],
+        [
+          "Legolas",
+          "Samwise"
+        ]
+      ],
+      "leftover": "Gandalf"
+    },
+    {
+      "date": "2026-03-23",
+      "pairs": [
+        [
+          "Frodo",
+          "Gandalf"
+        ],
+        [
+          "Pippin",
+          "Gimli"
+        ],
+        [
+          "Aragorn",
+          "Boromir"
+        ],
+        [
+          "Merry",
+          "Samwise"
+        ]
+      ],
+      "leftover": "Legolas"
+    },
+    {
+      "date": "2026-03-23",
+      "pairs": [
+        [
+          "Pippin",
+          "Boromir"
+        ],
+        [
+          "Aragorn",
+          "Gimli"
+        ],
+        [
+          "Legolas",
+          "Gandalf"
+        ],
+        [
+          "Frodo",
+          "Samwise"
+        ]
+      ],
+      "leftover": "Merry"
+    },
+    {
+      "date": "2026-03-23",
+      "pairs": [
+        [
+          "Gandalf",
+          "Boromir"
+        ],
+        [
+          "Samwise",
+          "Aragorn"
+        ],
+        [
+          "Merry",
+          "Legolas"
+        ],
+        [
+          "Frodo",
+          "Pippin"
+        ]
+      ],
+      "leftover": "Gimli"
+    },
+    {
+      "date": "2026-03-23",
+      "pairs": [
+        [
+          "Pippin",
+          "Samwise"
+        ],
+        [
+          "Merry",
+          "Boromir"
+        ],
+        [
+          "Aragorn",
+          "Gandalf"
+        ],
+        [
+          "Legolas",
+          "Gimli"
+        ]
+      ],
+      "leftover": "Frodo"
+    },
+    {
+      "date": "2026-03-23",
+      "pairs": [
+        [
+          "Frodo",
+          "Legolas"
+        ],
+        [
+          "Boromir",
+          "Samwise"
+        ],
+        [
+          "Pippin",
+          "Gandalf"
+        ],
+        [
+          "Gimli",
+          "Merry"
+        ]
+      ],
+      "leftover": "Aragorn"
+    },
+    {
+      "date": "2026-03-23",
+      "pairs": [
+        [
+          "Gandalf",
+          "Merry"
+        ],
+        [
+          "Aragorn",
+          "Frodo"
+        ],
+        [
+          "Boromir",
+          "Legolas",
+          "Pippin"
+        ],
+        [
+          "Gimli",
+          "Samwise"
+        ]
+      ],
+      "leftover": null
+    }
+  ]
+}

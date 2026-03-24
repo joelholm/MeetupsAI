@@ -61,15 +61,24 @@ def generate_pairings(data):
         p1, p2 = pair
         if p1 in used or p2 in used:
             continue
-        selected.append(pair)
+        selected.append([p1, p2])
         used.add(p1)
         used.add(p2)
 
-    leftover = None
     remaining = [person for person in shuffled if person not in used]
     if remaining:
-        leftover = remaining[0]
-    return selected, leftover
+        odd_person = remaining[0]
+        best_group_index = 0
+        best_score = None
+        for index, group in enumerate(selected):
+            d1 = last_met.get(get_person_key((odd_person, group[0])), "0000-00-00")
+            d2 = last_met.get(get_person_key((odd_person, group[1])), "0000-00-00")
+            score = (max(d1, d2), d1, d2)
+            if best_score is None or score < best_score:
+                best_score = score
+                best_group_index = index
+        selected[best_group_index].append(odd_person)
+    return selected, None
 
 
 def list_people(data):
@@ -112,7 +121,7 @@ def show_history(data):
 
     print("\nMeetup History:")
     for event in history:
-        pairs_text = ", ".join([f"{a} & {b}" for a, b in event.get("pairs", [])])
+        pairs_text = ", ".join([" & ".join(group) for group in event.get("pairs", [])])
         leftover = event.get("leftover")
         if leftover:
             pairs_text += f" | Leftover: {leftover}"
@@ -126,8 +135,8 @@ def run_meetup(data):
         return
 
     print("\nSuggested Pairings:")
-    for p1, p2 in pairs:
-        print(f"- {p1} + {p2}")
+    for group in pairs:
+        print(f"- {' + '.join(group)}")
     if leftover:
         print(f"- {leftover} has no partner this round (odd number of people).")
 
